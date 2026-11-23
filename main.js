@@ -372,6 +372,7 @@
 // Also, you should validate that the given string is not empty or null. If so, the method should return:
 // "Invalid String!"
 // const orderWord = (s) => (s ? [...s].sort().join('') : 'Invalid String!')
+
 // function orderWord(s) {
 // 	if (!s) {
 // 		return 'Invalid String'
@@ -379,3 +380,10 @@
 // 	return s.split('').sort().join('')
 // }
 // console.log(orderWord('Isnardo'))
+
+// 8kyu
+// Push a hash/an object into array
+// items = []
+// items.push{ a: 'b', c: 'd' }
+// items = []
+// items.push({ a: 'b', c: 'd' })
