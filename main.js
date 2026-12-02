@@ -387,3 +387,22 @@
 // items.push{ a: 'b', c: 'd' }
 // items = []
 // items.push({ a: 'b', c: 'd' })
+
+// 7kyu
+// Given a string of lowercase letters and an array of integer indices, capitalize all letters at the given indices. If an index is beyond the string, it should be ignored.
+// Examples:
+// "abcdef", [1,2,5]     ==> "aBCdeF"
+
+function capitalize(s, arr) {
+	let capS = s.split('')
+
+	for (let i = 0; i < arr.length; i++) {
+		if (capS[arr[i]]) {
+			capS[arr[i]] = capS[arr[i]].toUpperCase()
+		}
+	}
+
+	capS = capS.join('')
+	return capS
+}
+console.log(capitalize('isnardoaburto', [0, 7]))
